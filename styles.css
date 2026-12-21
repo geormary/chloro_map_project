@@ -1,0 +1,255 @@
+/* Mobile-first styles (based on the class template)
+   Colors come straight from the Datawrapper map scale:
+   cream #fbece3 -> pink #ec97af -> magenta #c2458e -> eggplant #6f1473
+   Color theory: the page uses a soft, low-saturation blush so the map stays the loudest thing on the page,
+   and the darkest map color (eggplant) is the accent. Same color family = analogous scheme, so it feels calm and unified.
+   Contrast checked (WCAG AA needs 4.5:1): text 15.3:1, gray-rose 9.4:1, eggplant 9.1:1, headline 12.7:1 */
+@import url('https://cdnjs.cloudflare.com/ajax/libs/normalize/7.0.0/normalize.min.css');
+
+:root {
+    --page-bg: #f7eef0;      /* soft blush, a muted mix of the map's cream and pink */
+    --card-bg: #ffffff;      /* white cards behind the maps and photo */
+    --text: #1a1a1a;         /* story text */
+    --muted: #4a3a40;        /* subhead, captions, source line */
+    --accent: #6f1473;       /* eggplant, the map's darkest step: links, rules, dateline */
+    --accent-dark: #4a0c4d;  /* deep eggplant: headline, link hover */
+    --accent-mid: #c2458e;   /* magenta, the map's third step: card edge */
+    --line: #e2cfd8;         /* light mauve borders */
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+}
+
+body {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 16px 48px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.125rem;
+    line-height: 1.65;
+    color: var(--text);
+    background: var(--page-bg);
+}
+
+h1, h3, h4, figcaption, .source {
+    font-family: Helvetica, Arial, sans-serif;
+}
+
+h1 {
+    font-size: 1.9rem;
+    line-height: 1.2;
+    margin: 24px 0 10px;
+    padding-top: 14px;
+    border-top: 6px solid var(--accent);   /* eggplant bar above the headline */
+    color: var(--accent-dark);
+}
+
+.dek {
+    font-size: 1.15rem;
+    font-weight: normal;
+    line-height: 1.4;
+    color: var(--muted);
+    margin: 0 0 12px;
+}
+
+.byline {
+    font-weight: bold;
+    margin: 0 0 24px;
+}
+
+p {
+    margin: 0 0 1.1em;
+}
+
+.dateline {
+    font-weight: bold;
+    color: var(--accent);
+}
+
+/* Links: eggplant, always underlined, clear focus ring for keyboard users */
+a {
+    color: var(--accent);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+a:hover {
+    color: var(--accent-dark);
+}
+
+a:focus-visible,
+iframe:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 2px;
+}
+
+/* Centered photo with caption + credit, on a white card */
+figure {
+    margin: 24px 0;
+    padding: 10px;
+    background: var(--card-bg);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    text-align: center;
+}
+
+img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 3px;
+}
+
+figcaption {
+    font-size: 0.9rem;
+    line-height: 1.45;
+    color: var(--muted);
+    margin-top: 8px;
+    text-align: left;
+}
+
+.credit {
+    display: block;
+    font-style: italic;
+    margin-top: 2px;
+}
+
+/* Datawrapper maps have a white background, so each sits on a white card.
+   The card also keeps Manhattan's cream color from blending into the page. */
+.map-card {
+    background: var(--card-bg);
+    border: 1px solid var(--line);
+    border-left: 5px solid var(--accent-mid);
+    border-radius: 8px;
+    padding: 12px;
+    margin: 24px 0 32px;
+    box-shadow: 0 2px 8px rgba(74, 12, 77, 0.08);
+}
+
+iframe {
+    display: block;
+    width: 100%;
+    border: 0;
+}
+
+.source {
+    font-family: Helvetica, Arial, sans-serif;
+}
+
+h1 {
+    font-size: 1.9rem;
+    line-height: 1.2;
+    margin: 24px 0 10px;
+    padding-top: 14px;
+    border-top: 6px solid var(--accent);   /* eggplant bar above the headline */
+    color: var(--accent-dark);
+}
+
+.dek {
+    font-size: 1.15rem;
+    font-weight: normal;
+    line-height: 1.4;
+    color: var(--muted);
+    margin: 0 0 12px;
+}
+
+.byline {
+    font-weight: bold;
+    margin: 0 0 24px;
+}
+
+p {
+    margin: 0 0 1.1em;
+}
+
+.dateline {
+    font-weight: bold;
+    color: var(--accent);
+}
+
+/* Links: eggplant, always underlined, clear focus ring for keyboard users */
+a {
+    color: var(--accent);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+a:hover {
+    color: var(--accent-dark);
+}
+
+a:focus-visible,
+iframe:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 2px;
+}
+
+/* Centered photo with caption + credit, on a white card */
+figure {
+    margin: 24px 0;
+    padding: 10px;
+    background: var(--card-bg);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    text-align: center;
+}
+
+img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 3px;
+}
+
+figcaption {
+    font-size: 0.9rem;
+    line-height: 1.45;
+    color: var(--muted);
+    margin-top: 8px;
+    text-align: left;
+}
+
+.credit {
+    display: block;
+    font-style: italic;
+    margin-top: 2px;
+}
+
+/* Datawrapper maps sit on white cards so their white background looks intentional */
+iframe {
+    display: block;
+    width: calc(100% - 2px);
+    min-width: 0 !important;
+    box-sizing: content-box;   /* so the border never crops the map's auto height */
+    margin: 24px 0 32px;
+    padding: 0;
+    background: var(--card-bg);
+    border: 1px solid var(--line) !important;
+    border-radius: 6px;
+}
+
+.source {
+    font-size: 0.9rem;
+    color: var(--muted);
+    border-top: 2px solid var(--line);
+    padding-top: 12px;
+    margin-top: 32px;
+}
+
+/* Tablet and up */
+@media (min-width: 700px) {
+    h1 {
+        font-size: 2.5rem;
+    }
+
+    .dek {
+        font-size: 1.3rem;
+    }
+}
